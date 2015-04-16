@@ -1,7 +1,7 @@
 v0.01
-HealthKit
-Onboarding/micro demographics (name/age/gender)
-Module #1: Move (3 questions/responses with 10 variations)
+* HealthKit
+* Onboarding/micro demographics (name/age/gender)
+* Module #1: Move (3 questions/responses with 10 variations)
 
 v0.02
 TrueVault
