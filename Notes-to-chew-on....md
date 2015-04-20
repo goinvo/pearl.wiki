@@ -1,0 +1,11 @@
+
+### Rewards
+4-6 different reward instances, with two major types:
+
+Intrinsic rewards
+Extrinsic rewards
+
+Important for rewarding the better behavior (post-achievement),
+as opposed to micro bribery to motivate the better behavior (pre-achievement).
+
+---
