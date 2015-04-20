@@ -2,7 +2,7 @@
 ### Rewards
 4-6 different reward instances, with two major types:
 
-Intrinsic rewards
+Intrinsic rewards  
 Extrinsic rewards
 
 Important for rewarding the better behavior (post-achievement),
