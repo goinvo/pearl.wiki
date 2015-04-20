@@ -5,4 +5,4 @@ Modules
 https://docs.google.com/a/wecreategoodness.com/spreadsheets/d/1K_fwz7yVWkIKwCD3csaR7R9nqGcZZcM7vfeCQo7UQKw/edit?usp=sharing
 
 General Design Idea, Onboarding
-![iOS Onboarding comp](https://www.dropbox.com/s/p7r5sl9jn2l1em4/pearl-ios-comp-draft.png?dl=0)
+![iOS Onboarding comp](https://dl.dropboxusercontent.com/u/4554644/pearl-ios-comp-draft.png)
