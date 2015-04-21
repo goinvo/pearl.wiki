@@ -29,6 +29,10 @@ Move
 Sleep  
 
 ### Terms of Use  
+TBD
+
+### User Rights
+TBD
 
 
 
