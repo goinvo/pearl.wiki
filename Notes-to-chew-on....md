@@ -17,4 +17,16 @@ For both good and bad behavior.
 
 ### Myopic Focus  
 What's my current care and trend looking like for my future health. How are we (service + person) focusing for the long-term?
+
+### Modules  
+Personality  
+Text style  
+Interactions  
+Data visualization  
+Healthcare data sources  
+Eat  
+Move  
+Sleep  
+
+
 ---
