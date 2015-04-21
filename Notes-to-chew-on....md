@@ -11,4 +11,10 @@ as opposed to micro bribery to motivate the better behavior (pre-achievement).
 ### Proactive + Reactive Messaging
 For both good and bad behavior.
 
+
+### Adaptive Behavior
+
+
+### Myopic Focus
+What's my current care and trend looking like for my future health. How are we (service + person) focusing for the long-term?
 ---
