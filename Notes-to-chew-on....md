@@ -35,8 +35,13 @@ TBD
 ### User Rights
 TBD
 
+### Devices
+TBD
+
 ### Misc
 Does the UI display passively some sense of good or bad activity. For example, if you're not moving is that app background sluggish but if you're highly active then is it bubbly and fast.
+
+
 
 
 ---
