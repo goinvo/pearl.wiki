@@ -28,5 +28,8 @@ Eat
 Move  
 Sleep  
 
+### Terms of Use  
+
+
 
 ---
