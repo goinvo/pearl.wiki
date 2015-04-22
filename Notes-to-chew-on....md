@@ -62,5 +62,9 @@ Field Experts (advice)
 Who is out there? Smartphone? Insured/Uninsured? Income brackets? Intersection of many.  
 What's needed?  
 
+### Engagement Measurement
+This may be a factor in extending or decreasing the conversation with the person. If they appear highly engaged then continue, if not then keep the convo brief.  
+A simple way to measure: Time to respond. <4s to respond = highly engaged. >10s to respond = low engagement.
+
 
 ---
