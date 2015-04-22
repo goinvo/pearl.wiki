@@ -39,7 +39,11 @@ TBD
 TBD
 
 ### Misc
-Does the UI display passively some sense of good or bad activity. For example, if you're not moving is that app background sluggish but if you're highly active then is it bubbly and fast.
+Does the UI display passively some sense of good or bad activity. For example, if you're not moving is that app background sluggish but if you're highly active then is it bubbly and fast.  
+
+Geo-fencing ideas (grocery store, restaurant, home, work)  
+
+Micro-surveys or assessments (user health facts, health knowledge)
 
 ### Spec out cost to run service
 TrueVault  
