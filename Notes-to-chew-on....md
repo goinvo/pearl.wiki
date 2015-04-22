@@ -56,4 +56,9 @@ Field Experts (advice)
 ???
 
 
+### Market Research
+Who is out there? Smartphone? Insured/Uninsured? Income brackets? Intersection of many.  
+What's needed?  
+
+
 ---
