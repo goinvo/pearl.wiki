@@ -43,7 +43,9 @@ Does the UI display passively some sense of good or bad activity. For example, i
 
 Geo-fencing ideas (grocery store, restaurant, home, work)  
 
-Micro-surveys or assessments (user health facts, health knowledge)
+Micro-surveys or assessments (user health facts, health knowledge)  
+
+Pearl needs DEEP behavior design, behavior change, and behavior management knowledge & theory driving it from the "nudge corner" of the ring.
 
 ### Spec out cost to run service
 TrueVault  
