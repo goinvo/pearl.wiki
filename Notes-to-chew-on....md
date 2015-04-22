@@ -45,7 +45,9 @@ Geo-fencing ideas (grocery store, restaurant, home, work)
 
 Micro-surveys or assessments (user health facts, health knowledge)  
 
-Pearl needs DEEP behavior design, behavior change, and behavior management knowledge & theory driving it from the "nudge corner" of the ring.
+Pearl needs DEEP behavior design, behavior change, and behavior management knowledge & theory driving it from the "nudge corner" of the ring.  
+
+Service scale to feature phones? Swap App out for SMS?
 
 ### Spec out cost to run service
 TrueVault  
