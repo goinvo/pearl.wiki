@@ -47,7 +47,11 @@ Micro-surveys or assessments (user health facts, health knowledge)
 
 Pearl needs DEEP behavior design, behavior change, and behavior management knowledge & theory driving it from the "nudge corner" of the ring.  
 
-Service scale to feature phones? Swap App out for SMS?
+Service scale to feature phones? Swap App out for SMS.
+
+How to visualize Eat, Move, Sleep.
+
+ALICEBOT http://www.alicebot.org/about.html
 
 ### Spec out cost to run service
 TrueVault  
