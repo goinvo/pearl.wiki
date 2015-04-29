@@ -53,6 +53,14 @@ How to visualize Eat, Move, Sleep.
 
 ALICEBOT http://www.alicebot.org/about.html
 
+Who is our ResearchKit expert? Randomized Control Trial (RCT) expert?
+
+Think about the path from a Randomized Control Trial to publishing
+
+Early adopter usage: Hand select VIP users and apply a level of human interaction in addition to the already machine interaction. Certain triggers that identify where a human should jump in and amplify the service?
+
+Focus on basics of a human care plan first then rope in conditions.
+
 ### Spec out cost to run service
 TrueVault  
 Servers  
