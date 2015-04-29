@@ -61,7 +61,7 @@ Early adopter usage: Hand select VIP users and apply a level of human interactio
 
 Focus on basics of a human care plan first then rope in conditions.
 
-How are we risk stratifying people?
+How are we risk stratifying people? Open source.
 
 ### Spec out cost to run service
 TrueVault  
@@ -70,6 +70,13 @@ App store fees
 Engineers/Designer/PM/Content
 Field Experts (advice)
 ???
+
+
+### Healthcare Payment Future
+How are we building in the currently future model of paying for healthcare services into our service? We should be accounting for this model.
+Research different payment models.
+Patients could be paying for this + clinicians as well.  
+Set chunk of $$$ set aside per patient for clinician to care. Can Pearl grab a tiny slice of that to care for the patient in between clinic visits?
 
 
 ### Market Research
