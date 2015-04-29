@@ -1,4 +1,3 @@
-
 ### Rewards
 4-6 different reward instances, with two major types:
 
@@ -28,6 +27,7 @@ Eat
 Move  
 Sleep  
 Condition
+Environment: Weather, Pollen...
 
 ### Terms of Use  
 TBD
@@ -60,6 +60,8 @@ Think about the path from a Randomized Control Trial to publishing
 Early adopter usage: Hand select VIP users and apply a level of human interaction in addition to the already machine interaction. Certain triggers that identify where a human should jump in and amplify the service?
 
 Focus on basics of a human care plan first then rope in conditions.
+
+How are we risk stratifying people?
 
 ### Spec out cost to run service
 TrueVault  
