@@ -63,6 +63,8 @@ Focus on basics of a human care plan first then rope in conditions.
 
 How are we risk stratifying people? Open source.
 
+Drivel = conversation engine.
+
 ### Spec out cost to run service
 TrueVault  
 Servers  
